@@ -15,3 +15,14 @@ Audios named as audioname-j belong to the jazz predictions, whereas audios named
 
 [Dropouts Jazz](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/2.ReservoirComputing-j.wav)
 
+[Reservoir Computing Beethoven](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/2.ReservoirComputing-b.wav)
+
+[Reservoir Computing Jazz](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/2.ReservoirComputing-j.wav)
+
+[AR Beethoven](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/4.AR-b.wav)
+
+[AR Jazz](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/4.AR-j.wav)
+
+[PatMat Beethoven](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/5.PatMat-b.wav)
+
+[PatMat Jazz](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/5.PatMat-j.wav)
