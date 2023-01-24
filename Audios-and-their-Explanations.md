@@ -30,6 +30,7 @@ The links for the audios:
 
 [PatMat Jazz](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/5.PatMat-j.wav)
 
+**To conclude reservoir computing is the optimal method for audio prediction.**
 
 References:
 [1]
