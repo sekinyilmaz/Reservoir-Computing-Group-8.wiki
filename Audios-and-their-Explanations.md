@@ -1,9 +1,9 @@
-
+Figures below show the performance comparison of reservoir computing and commonly-used alternative methods in audio prediction. To compare the methods,two different audio examples were taken from [1](the links for the audio is provided below) both with a duration of five seconds and a sampling rate of 44100 Hz. The first one is a short recording of a Jazz quartet and the second an orchestra composition by Beethoven. 27 dropout were generated at random locations within each audiofile, resulting in two percent of corrupted audio. A short extract with dropouts from the first audio example is shown in Figure 3. The prediction performance of reservoir computing for both examples is compared to two commonly used alternative models: a pattern matching algorithm (PatMat) and a linear autoregressive (AR) model.
 
 ![image](https://user-images.githubusercontent.com/87525173/214415571-245f528c-9395-4b4d-b705-8fbdaeab8b2b.png)
 
 
-The Audios used in the simulations could be reached with the links below:
+The links for the audios:
 
 
 [Original Beethoven](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/0.Original-b.wav)
