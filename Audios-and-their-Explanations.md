@@ -6,5 +6,12 @@ Audios named as audioname-j belong to the jazz predictions, whereas audios named
 
 
 
-[Audios](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8)
+[Original Beethoven](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/0.Original-b.wav)
+
+[Original Jazz](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/0.Original-j.wav)
+
+
+[Dropouts Beethoven](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/1.Dropouts-b.wav)
+
+[Dropouts Jazz](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/2.ReservoirComputing-j.wav)
 
