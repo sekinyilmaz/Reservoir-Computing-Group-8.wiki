@@ -3,7 +3,9 @@
 ![image](https://user-images.githubusercontent.com/87525173/214415571-245f528c-9395-4b4d-b705-8fbdaeab8b2b.png)
 
 
-#The Audios used in the simulations could be reached with the links below:
+The Audios used in the simulations could be reached with the links below:
+
+
 [Original Beethoven](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/0.Original-b.wav)
 
 [Original Jazz](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/0.Original-j.wav)
