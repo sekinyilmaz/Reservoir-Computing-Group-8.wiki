@@ -26,3 +26,7 @@ The links for the audios:
 [PatMat Beethoven](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/5.PatMat-b.wav)
 
 [PatMat Jazz](https://github.com/sekinyilmaz/Reservoir-Computing-Group-8/blob/99d888ae2101f2ec19b4fb6fccd483870c051f2b/5.PatMat-j.wav)
+
+
+References:
+[1]
